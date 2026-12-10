@@ -3046,9 +3046,6 @@ class App(Generic[ReturnType], DOMNode):
 
         Raises:
             ScreenError: If the screen can't be installed.
-
-        Returns:
-            An awaitable that awaits the mounting of the screen and its children.
         """
         if name in self._installed_screens:
             raise ScreenError(f"Can't install screen; {name!r} is already installed")
